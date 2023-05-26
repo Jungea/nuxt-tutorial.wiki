@@ -1,5 +1,3 @@
-# Installation
-
 - 프로젝트 생성
 ```shell
 > npx nuxi init nuxt-tutorial
